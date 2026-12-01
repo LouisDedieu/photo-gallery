@@ -63,4 +63,5 @@ export const albums: Album[] = [
   // Albums publics - photos d'événements téléchargeables par le public
   // Exemple:
   // { slug: 'soiree-2026-03-15', title: 'Soirée du 15 mars', date: '2026-03-15' },
+  { slug: 'koy-club-28-novembre', title: 'Soirée Koy du 28 novembre', date: '2026-11-28' },
 ]
